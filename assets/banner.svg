@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">vegecederi — Rust developer</title>
+  <desc id="desc">Centered chrome lettering against a quiet star field with a soft cosmic glow. Stars gently twinkle.</desc>
+  <defs>
+    <linearGradient id="space" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#080b11"/><stop offset=".52" stop-color="#151d29"/><stop offset="1" stop-color="#10151e"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="48%" r="50%">
+      <stop stop-color="#879cb9" stop-opacity=".22"/><stop offset=".53" stop-color="#7588a5" stop-opacity=".08"/><stop offset="1" stop-color="#151b26" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#fdfdff"/><stop offset=".36" stop-color="#d6dfe9"/><stop offset=".50" stop-color="#99a8bc"/><stop offset=".53" stop-color="#f0f4fa"/><stop offset="1" stop-color="#a4b2c4"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop stop-color="#aabbd2" stop-opacity="0"/><stop offset=".5" stop-color="#aabbd2" stop-opacity=".38"/><stop offset="1" stop-color="#aabbd2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .star { animation: twinkle 6s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: .18; } 50% { opacity: var(--peak, .85); } }
+    .spark { animation: sparkle 6s ease-in-out infinite; }
+    @keyframes sparkle { 0%, 100% { opacity: .25; } 50% { opacity: .88; } }
+    @media (prefers-reduced-motion: reduce) { .star, .spark { animation: none; } }
+  </style>
+  <rect width="1200" height="300" fill="url(#space)"/>
+  <ellipse cx="600" cy="145" rx="590" ry="220" fill="url(#halo)"/>
+  <g fill="#dce8f8">
+    <circle class="star" cx="846.9" cy="258.7" r="0.65" opacity="0.54" style="--peak:0.84;animation-duration:5.81s;animation-delay:-4.19s"/>
+    <circle class="star" cx="1131.3" cy="81.5" r="0.65" opacity="0.36" style="--peak:0.66;animation-duration:7.68s;animation-delay:-5.09s"/>
+    <circle class="star" cx="175.1" cy="85.8" r="1.1" opacity="0.44" style="--peak:0.74;animation-duration:4.81s;animation-delay:-5.35s"/>
+    <circle class="star" cx="1027.8" cy="48.6" r="0.65" opacity="0.28" style="--peak:0.58;animation-duration:6.70s;animation-delay:-7.20s"/>
+    <circle class="star" cx="227.0" cy="215.7" r="1.1" opacity="0.61" style="--peak:0.91;animation-duration:4.90s;animation-delay:-5.99s"/>
+    <circle class="star" cx="1058.7" cy="145.5" r="0.8" opacity="0.38" style="--peak:0.68;animation-duration:4.95s;animation-delay:-0.87s"/>
+    <circle class="star" cx="264.2" cy="46.2" r="0.9" opacity="0.74" style="--peak:1.00;animation-duration:6.08s;animation-delay:-0.57s"/>
+    <circle class="star" cx="973.1" cy="183.1" r="0.9" opacity="0.54" style="--peak:0.84;animation-duration:5.50s;animation-delay:-4.92s"/>
+    <circle class="star" cx="797.3" cy="250.5" r="1.7" opacity="0.62" style="--peak:0.92;animation-duration:4.28s;animation-delay:-7.73s"/>
+    <circle class="star" cx="847.3" cy="221.9" r="1.7" opacity="0.63" style="--peak:0.93;animation-duration:5.68s;animation-delay:-2.17s"/>
+    <circle class="star" cx="658.0" cy="237.3" r="0.8" opacity="0.71" style="--peak:1.00;animation-duration:4.00s;animation-delay:-4.66s"/>
+    <circle class="star" cx="450.3" cy="233.9" r="0.8" opacity="0.66" style="--peak:0.96;animation-duration:6.28s;animation-delay:-7.46s"/>
+    <circle class="star" cx="1026.1" cy="86.6" r="0.65" opacity="0.77" style="--peak:1.00;animation-duration:7.02s;animation-delay:-7.98s"/>
+    <circle class="star" cx="618.1" cy="65.8" r="0.9" opacity="0.40" style="--peak:0.70;animation-duration:3.77s;animation-delay:-0.10s"/>
+    <circle class="star" cx="210.8" cy="176.9" r="0.65" opacity="0.53" style="--peak:0.83;animation-duration:6.37s;animation-delay:-1.58s"/>
+    <circle class="star" cx="407.9" cy="251.6" r="0.9" opacity="0.32" style="--peak:0.62;animation-duration:7.69s;animation-delay:-7.73s"/>
+    <circle class="star" cx="327.4" cy="274.5" r="0.65" opacity="0.32" style="--peak:0.62;animation-duration:7.03s;animation-delay:-0.53s"/>
+    <circle class="star" cx="916.1" cy="105.4" r="0.8" opacity="0.66" style="--peak:0.96;animation-duration:5.54s;animation-delay:-3.21s"/>
+    <circle class="star" cx="1064.5" cy="12.1" r="1.1" opacity="0.43" style="--peak:0.73;animation-duration:3.84s;animation-delay:-1.12s"/>
+    <circle class="star" cx="353.6" cy="256.2" r="1.1" opacity="0.73" style="--peak:1.00;animation-duration:4.67s;animation-delay:-2.51s"/>
+    <circle class="star" cx="931.3" cy="273.4" r="1.7" opacity="0.75" style="--peak:1.00;animation-duration:7.12s;animation-delay:-5.30s"/>
+    <circle class="star" cx="1148.4" cy="155.7" r="0.9" opacity="0.34" style="--peak:0.64;animation-duration:4.25s;animation-delay:-3.75s"/>
+    <circle class="star" cx="237.2" cy="50.3" r="0.65" opacity="0.27" style="--peak:0.57;animation-duration:6.12s;animation-delay:-7.30s"/>
+    <circle class="star" cx="117.5" cy="109.0" r="0.8" opacity="0.67" style="--peak:0.97;animation-duration:7.38s;animation-delay:-0.84s"/>
+    <circle class="star" cx="39.7" cy="188.0" r="0.9" opacity="0.57" style="--peak:0.87;animation-duration:6.86s;animation-delay:-7.88s"/>
+    <circle class="star" cx="1077.7" cy="24.7" r="0.65" opacity="0.76" style="--peak:1.00;animation-duration:3.98s;animation-delay:-4.77s"/>
+    <circle class="star" cx="1084.2" cy="105.0" r="0.8" opacity="0.49" style="--peak:0.79;animation-duration:6.82s;animation-delay:-5.65s"/>
+    <circle class="star" cx="1087.3" cy="225.8" r="0.8" opacity="0.52" style="--peak:0.82;animation-duration:6.33s;animation-delay:-3.48s"/>
+    <circle class="star" cx="21.5" cy="186.3" r="1.4" opacity="0.68" style="--peak:0.98;animation-duration:5.58s;animation-delay:-1.21s"/>
+    <circle class="star" cx="769.7" cy="19.5" r="0.65" opacity="0.56" style="--peak:0.86;animation-duration:4.99s;animation-delay:-5.53s"/>
+    <circle class="star" cx="1094.6" cy="16.3" r="0.65" opacity="0.31" style="--peak:0.61;animation-duration:5.65s;animation-delay:-7.85s"/>
+    <circle class="star" cx="129.6" cy="33.2" r="1.4" opacity="0.61" style="--peak:0.91;animation-duration:5.66s;animation-delay:-4.38s"/>
+    <circle class="star" cx="1086.1" cy="139.4" r="0.8" opacity="0.48" style="--peak:0.78;animation-duration:6.78s;animation-delay:-5.13s"/>
+    <circle class="star" cx="976.4" cy="226.1" r="1.1" opacity="0.28" style="--peak:0.58;animation-duration:6.42s;animation-delay:-0.89s"/>
+    <circle class="star" cx="875.4" cy="241.8" r="1.4" opacity="0.51" style="--peak:0.81;animation-duration:5.38s;animation-delay:-2.06s"/>
+    <circle class="star" cx="272.7" cy="94.3" r="1.4" opacity="0.74" style="--peak:1.00;animation-duration:7.21s;animation-delay:-2.56s"/>
+    <circle class="star" cx="114.5" cy="176.6" r="1.1" opacity="0.44" style="--peak:0.74;animation-duration:5.53s;animation-delay:-7.24s"/>
+    <circle class="star" cx="424.0" cy="62.4" r="1.1" opacity="0.27" style="--peak:0.57;animation-duration:5.52s;animation-delay:-6.81s"/>
+    <circle class="star" cx="539.8" cy="231.7" r="0.8" opacity="0.74" style="--peak:1.00;animation-duration:5.95s;animation-delay:-3.85s"/>
+    <circle class="star" cx="1024.1" cy="66.7" r="0.65" opacity="0.58" style="--peak:0.88;animation-duration:3.79s;animation-delay:-2.42s"/>
+    <circle class="star" cx="1135.9" cy="208.5" r="0.8" opacity="0.68" style="--peak:0.98;animation-duration:4.99s;animation-delay:-7.46s"/>
+    <circle class="star" cx="279.5" cy="74.6" r="0.9" opacity="0.42" style="--peak:0.72;animation-duration:5.80s;animation-delay:-3.38s"/>
+    <circle class="star" cx="1001.9" cy="231.4" r="0.65" opacity="0.38" style="--peak:0.68;animation-duration:7.48s;animation-delay:-6.18s"/>
+    <circle class="star" cx="203.5" cy="98.6" r="0.9" opacity="0.52" style="--peak:0.82;animation-duration:4.34s;animation-delay:-7.37s"/>
+    <circle class="star" cx="624.9" cy="239.7" r="1.7" opacity="0.70" style="--peak:1.00;animation-duration:5.71s;animation-delay:-4.45s"/>
+    <circle class="star" cx="936.5" cy="19.6" r="1.7" opacity="0.44" style="--peak:0.74;animation-duration:7.75s;animation-delay:-6.33s"/>
+    <circle class="star" cx="988.6" cy="136.9" r="1.1" opacity="0.67" style="--peak:0.97;animation-duration:4.74s;animation-delay:-2.96s"/>
+    <circle class="star" cx="925.6" cy="260.3" r="1.1" opacity="0.47" style="--peak:0.77;animation-duration:4.45s;animation-delay:-7.30s"/>
+    <circle class="star" cx="1083.7" cy="125.4" r="1.4" opacity="0.75" style="--peak:1.00;animation-duration:5.24s;animation-delay:-2.22s"/>
+    <circle class="star" cx="272.5" cy="200.9" r="0.65" opacity="0.55" style="--peak:0.85;animation-duration:3.65s;animation-delay:-7.94s"/>
+    <circle class="star" cx="135.2" cy="177.4" r="1.4" opacity="0.75" style="--peak:1.00;animation-duration:6.67s;animation-delay:-2.19s"/>
+    <circle class="star" cx="235.4" cy="28.2" r="0.65" opacity="0.39" style="--peak:0.69;animation-duration:6.32s;animation-delay:-0.83s"/>
+    <circle class="star" cx="89.6" cy="226.8" r="0.9" opacity="0.40" style="--peak:0.70;animation-duration:4.97s;animation-delay:-4.00s"/>
+    <circle class="star" cx="89.0" cy="269.9" r="0.65" opacity="0.66" style="--peak:0.96;animation-duration:5.69s;animation-delay:-3.75s"/>
+    <circle class="star" cx="651.6" cy="40.3" r="0.65" opacity="0.55" style="--peak:0.85;animation-duration:4.64s;animation-delay:-6.51s"/>
+  </g>
+  <g stroke="#dce8fa" stroke-width="1" fill="none" opacity=".72">
+    <path class="spark" style="animation-delay:-1s" d="M214 76v10m-5-5h10"/>
+    <path class="spark" style="animation-delay:-3s" d="M1002 63v14m-7-7h14"/>
+    <path class="spark" style="animation-delay:-4.4s" d="M959 239v10m-5-5h10"/>
+    <path class="spark" style="animation-delay:-2.4s" d="M144 229v8m-4-4h8"/>
+  </g>
+  <g stroke="url(#orbit)" fill="none" opacity=".6">
+    <path d="M0 268 Q600 335 1200 256"/>
+    <path d="M0 282 Q600 347 1200 270" opacity=".5"/>
+    <path d="M0 38 Q600 -24 1200 36" opacity=".38"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="143" fill="url(#chrome)" font-size="76" font-weight="800" letter-spacing="-2">vegecederi</text>
+    <text x="600" y="183" fill="#c5cedb" font-size="22" letter-spacing=".3">Rust developer / Open source / Linux</text>
+  </g>
+  <path d="M570 207H630" stroke="#a3b3c7" stroke-width="1.5" opacity=".8"/>
+</svg>

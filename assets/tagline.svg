@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="46" viewBox="0 0 700 46" role="img" aria-label="Building beyond the limits.">
+  <defs>
+    <linearGradient id="silver"><stop stop-color="#8796ac"/><stop offset=".55" stop-color="#a8b6ca"/><stop offset="1" stop-color="#8999b0"/></linearGradient>
+  </defs>
+  <style>
+    .reveal { animation: reveal 1.8s steps(27,end) both; }
+    @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+  </style>
+  <g transform="translate(167 0)"><g class="reveal">
+    <text x="0" y="31" textLength="366" lengthAdjust="spacingAndGlyphs" font-family="monospace" font-size="22" fill="url(#silver)">Building beyond the limits.</text>
+  </g></g>
+</svg>
