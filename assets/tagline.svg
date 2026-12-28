@@ -1,13 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="46" viewBox="0 0 700 46" role="img" aria-label="Building beyond the limits.">
-  <defs>
-    <linearGradient id="silver"><stop stop-color="#8796ac"/><stop offset=".55" stop-color="#a8b6ca"/><stop offset="1" stop-color="#8999b0"/></linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="46" viewBox="0 0 700 46" role="img" aria-labelledby="title">
+  <title id="title">Building beyond the limits — Powered by Rust — Open source, open universe — One commit at a time</title>
   <style>
-    .reveal { animation: reveal 1.8s steps(27,end) both; }
-    @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+    .phrase { opacity: 0; animation: cycle 24s linear infinite; }
+    .first { opacity: 1; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(3px); }
+      3%, 21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-3px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .phrase { animation: none; opacity: 0; }
+      .first { opacity: 1; }
+    }
   </style>
-  <g transform="translate(167 0)"><g class="reveal">
-    <text x="0" y="31" textLength="366" lengthAdjust="spacingAndGlyphs" font-family="monospace" font-size="22" fill="url(#silver)">Building beyond the limits.</text>
-  </g></g>
+  <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="24" fill="#a7b2c3">
+    <text class="phrase first" x="350" y="31" style="animation-delay:0s">Building beyond the limits.</text>
+    <text class="phrase" x="350" y="31" style="animation-delay:6s">Powered by Rust.</text>
+    <text class="phrase" x="350" y="31" style="animation-delay:12s">Open source, open universe.</text>
+    <text class="phrase" x="350" y="31" style="animation-delay:18s">One commit at a time.</text>
+  </g>
 </svg>
